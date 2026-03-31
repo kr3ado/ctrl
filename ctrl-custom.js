@@ -422,7 +422,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   gsap.ticker.lagSmoothing(0);
 
   initDetectScrollingDirection();
-  initScrollToAnchorLenis();
+  initScrollToAnchorLenis(lenis);
   initMobileHamburgerNav();
   initModalBasic();
   initBasicFormValidation();
